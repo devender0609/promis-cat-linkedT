@@ -1,0 +1,43 @@
+{
+  "built_at": "Thu Aug 21 19:52:03 2025",
+  "method": "centered_shrink",
+  "alpha": 0.85,
+  "domains": {
+    "Physical Function": {
+      "breakpoints": [
+        {
+          "x": 30,
+          "y": 33.0
+        },
+        {
+          "x": 70,
+          "y": 67.0
+        }
+      ]
+    },
+    "Pain Interference": {
+      "breakpoints": [
+        {
+          "x": 30,
+          "y": 33.0
+        },
+        {
+          "x": 70,
+          "y": 67.0
+        }
+      ]
+    },
+    "Ability to Participate in Social Roles": {
+      "breakpoints": [
+        {
+          "x": 30,
+          "y": 33.0
+        },
+        {
+          "x": 70,
+          "y": 67.0
+        }
+      ]
+    }
+  }
+}
